@@ -2,7 +2,6 @@
 
 **If these skills were useful, please give this repo a star ⭐.**
 
-![Business Context Skills by Automations.app](assets/cover.svg)
 
 [Automations.app](https://automations.app/) · [MIT License](LICENSE)
 

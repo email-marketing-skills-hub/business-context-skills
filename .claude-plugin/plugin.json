@@ -9,7 +9,6 @@
   },
   "homepage": "https://automations.app/",
   "repository": "https://github.com/email-marketing-skills-hub/business-context-skills",
-  "icon": "./.claude-plugin/icon.png",
   "license": "MIT",
   "keywords": [
     "business context",
