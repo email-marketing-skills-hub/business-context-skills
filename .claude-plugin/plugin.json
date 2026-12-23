@@ -1,0 +1,24 @@
+{
+  "name": "business-context-skills",
+  "displayName": "Business Context Skills - Automations.app",
+  "version": "1.0.0",
+  "description": "12 business context skills for shared business knowledge, KPI definitions, account mapping, audience context, currencies, targets, reporting rules, privacy and AI-agent analysis.",
+  "author": {
+    "name": "Automations.app",
+    "url": "https://automations.app/"
+  },
+  "homepage": "https://automations.app/",
+  "repository": "https://github.com/email-marketing-skills-hub/business-context-skills",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "MIT",
+  "keywords": [
+    "business context",
+    "shared business knowledge",
+    "KPI definitions",
+    "reporting",
+    "marketing analytics",
+    "AI agents",
+    "business intelligence",
+    "agent skills"
+  ]
+}
